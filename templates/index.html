@@ -1,21 +1,51 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
+{% extends "base.html" %}
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+{% block title %}
+Dashboard — Orynth CRM
+{% endblock %}
 
-    <title>Orynth CRM</title>
+{% block content %}
 
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-</head>
+<div class="dashboard-header">
 
-<body>
+    <h2>Dashboard</h2>
 
-    <h1>Orynth CRM</h1>
+    <p>Visão geral do seu negócio.</p>
 
-    <p>Sistema de gerenciamento para pequenos negócios.</p>
+</div>
 
-</body>
+<div class="dashboard-cards">
 
-</html>
+    <div class="card">
+
+        <h3>Clientes</h3>
+
+        <p class="card-number">0</p>
+
+        <span>Total cadastrados</span>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Vendas</h3>
+
+        <p class="card-number">R$ 0,00</p>
+
+        <span>Este mês</span>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Produtos</h3>
+
+        <p class="card-number">0</p>
+
+        <span>Cadastrados</span>
+
+    </div>
+
+</div>
+
+{% endblock %}

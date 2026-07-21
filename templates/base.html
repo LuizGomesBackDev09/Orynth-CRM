@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}Orynth CRM{% endblock %}</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h1>ORYNTH</h1>
+                <span>CRM</span>
+            </div>
+
+            <nav class="menu">
+
+                <a href="/" class="menu-item">
+                    Dashboard
+                </a>
+
+                <a href="#" class="menu-item">
+                    Clientes
+                </a>
+
+                <a href="#" class="menu-item">
+                    Produtos
+                </a>
+
+                <a href="/clientes" class="menu-item">
+                    Clientes
+                </a>
+
+            </nav>
+
+        </aside>
+
+        <main class="main-content">
+
+            {% block content %}
+            {% endblock %}
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>
